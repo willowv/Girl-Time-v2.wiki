@@ -8,6 +8,10 @@ These aren't included in the settings exported when building a modpack, so you'l
 ```
 -XX:+UseZGC -XX:+ZGenerational -XX:ReservedCodeCacheSize=512m
 ```
+Both of the launchers listed below have another way of specifying memory allocation, but technically the following arguments would also be set:
+```
+-Xms=11444m -Xmx=11444m
+```
 
 #### Modrinth App
 1. Click the vertical dots button on the instance, and open Settings
@@ -15,14 +19,14 @@ These aren't included in the settings exported when building a modpack, so you'l
 3. Drag the memory allocation slider to 11456 or type it in. This represents ~12GB of RAM allocation.
 4. Add the arguments in the provided box. These tell Java to use advanced garbage collection and reserve extra memory for code caching.
 
-<img width="1205" height="758" alt="The Modrinth app Instance Settings menu, open to the Java and memory tab" src="https://github.com/user-attachments/assets/ed3d5078-971c-449c-92a7-c29444d2f00f" />
+<img height="400" alt="The Modrinth app Instance Settings menu, open to the Java and memory tab" src="https://github.com/user-attachments/assets/ed3d5078-971c-449c-92a7-c29444d2f00f" />
 
 #### Prism Launcher
 1. Edit the instance, go to Settings -> Java
 2. Check the box marked Memory and type 11444 into each of the memory usage boxes. This represents ~12GB of RAM allocation.
 3. Check the box marked Java Arguments and paste the above arguments in. These tell Java to use advanced garbage collection and reserve extra memory for code caching.
 
-<img width="1340" height="644" alt="The Prism Launcher Instance Settings menu, open to the Java tab" src="https://github.com/user-attachments/assets/5b2e9e6e-207b-4756-8455-e7ca9c68b684" />
+<img height="400" alt="The Prism Launcher Instance Settings menu, open to the Java tab" src="https://github.com/user-attachments/assets/5b2e9e6e-207b-4756-8455-e7ca9c68b684" />
 
 ## Creating your first world
 Choose the difficulty setting you'd like; I recommend turning on Commands for most modpacks in case you encounter something buggy you need to deal with.
@@ -31,4 +35,4 @@ The game will run a little slow for a minute or so when you first join your new 
 
 Here's what it should look like when things are working well!
 
-<img width="1724" height="970" alt="The sun rises over a large body of water, with forests and mountains in the distance." src="https://github.com/user-attachments/assets/123dfac1-9336-44f8-a633-0d1cf9ac8f88" />
+<img height="500" alt="The sun rises over a large body of water, with forests and mountains in the distance." src="https://github.com/user-attachments/assets/123dfac1-9336-44f8-a633-0d1cf9ac8f88" />
