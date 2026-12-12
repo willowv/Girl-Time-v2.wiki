@@ -26,3 +26,7 @@ These aren't included in the settings exported when building a modpack, so you'l
 Choose the difficulty setting you'd like; I recommend turning on Commands for most modpacks in case you encounter something buggy you need to deal with.
 
 The game will run a little slow for a minute or so when you first join your new world while it builds distant terrain. Once it evens out, it'll be really pretty and should run smoothly. If not, make sure you followed the Java settings above, and then if it's still an issue you can file an Issue here on Github.
+
+Here's what it should look like when things are working well!
+
+<img width="1724" height="970" alt="2026-12-04_21 21 39" src="https://github.com/user-attachments/assets/123dfac1-9336-44f8-a633-0d1cf9ac8f88" />
