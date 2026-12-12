@@ -29,4 +29,4 @@ The game will run a little slow for a minute or so when you first join your new 
 
 Here's what it should look like when things are working well!
 
-<img width="1724" height="970" alt="2026-12-04_21 21 39" src="https://github.com/user-attachments/assets/123dfac1-9336-44f8-a633-0d1cf9ac8f88" />
+<img width="1724" height="970" alt="The sun rises over a large body of water, with forests and mountains in the distance." src="https://github.com/user-attachments/assets/123dfac1-9336-44f8-a633-0d1cf9ac8f88" />
