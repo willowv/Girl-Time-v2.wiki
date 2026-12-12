@@ -9,18 +9,23 @@ Once you have an instance set up, you'll need to do one last finishing step befo
 ### Recommended Java Arguments
 These aren't included in the settings exported when building a modpack, so you'll need to add them yourself. They're pretty important!
 ```
--XX:+UseZGC -XX:+ZGenerational -XX:ReservedCodeCacheSize=512m -Xms11444m -Xmx11444m
+-XX:+UseZGC -XX:+ZGenerational -XX:ReservedCodeCacheSize=512m
 ```
 
 #### Modrinth App
-1. Edit the instance, go to Java and memory -> Customize
-2. Drag the memory allocation slider to 11444 or type it in. This represents 12GB of RAM allocation.
-3. Add the arguments in the provided box. These tell Java to use advanced garbage collection and reserve extra memory for code caching.
+1. Click the vertical dots button on the instance, and open Settings
+2. Go to Java and memory -> Customize
+3. Drag the memory allocation slider to 11456 or type it in. This represents ~12GB of RAM allocation.
+4. Add the arguments in the provided box. These tell Java to use advanced garbage collection and reserve extra memory for code caching.
+
+<img width="1205" height="758" alt="The Modrinth app Instance Settings menu, open to the Java and memory tab" src="https://github.com/user-attachments/assets/ed3d5078-971c-449c-92a7-c29444d2f00f" />
 
 #### Prism Launcher
 1. Edit the instance, go to Settings -> Java
-2. Check the box marked Memory and type 11444 into each of the memory usage boxes. This represents 12GB of RAM allocation.
+2. Check the box marked Memory and type 11444 into each of the memory usage boxes. This represents ~12GB of RAM allocation.
 3. Check the box marked Java Arguments and paste the above arguments in. These tell Java to use advanced garbage collection and reserve extra memory for code caching.
+
+<img width="1340" height="644" alt="The Prism Launcher Instance Settings menu, open to the Java tab" src="https://github.com/user-attachments/assets/5b2e9e6e-207b-4756-8455-e7ca9c68b684" />
 
 ## Creating your first world
 Choose the difficulty setting you'd like; I recommend turning on Commands for most modpacks in case you encounter something buggy you need to deal with.
