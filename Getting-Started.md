@@ -1,0 +1,28 @@
+# Welcome to Girl Time!
+Thanks so much for checking out my modpack. This modpack is a distillation of everything I think is fun about modded Minecraft. It gives a drive that I feel is missing in vanilla minecraft, and adds a lot of fun and color to the world. It's also a place for me to express some feelings about gender and being transmisogyny affected. You don't _have_ to be transfeminine to enjoy this modpack, but that is very much the target audience. For those of you who wouldn't claim that identity, I hope you still have fun, and that some part of it sticks with you.
+
+## Getting Set Up
+I recommend using either the [Modrinth App](https://modrinth.com/app) or [Prism Launcher](https://prismlauncher.org/) to download and set up Modpacks. They each have a built in browser for discovering new modpacks, and you can simply type in "Girl Time" under Modrinth to find this one. Note that you will need to have a valid Minecraft account you can log into to play.
+
+Once you have an instance set up, you'll need to do one last finishing step before you launch the game, which is to set up the Java arguments in the instance settings. I carefully chose these arguments to optimize the performance of the pack, and without doing this, you may find things to be unplayable.
+
+### Recommended Java Arguments
+These aren't included in the settings exported when building a modpack, so you'll need to add them yourself. They're pretty important!
+```
+-XX:+UseZGC -XX:+ZGenerational -XX:ReservedCodeCacheSize=512m -Xms11444m -Xmx11444m
+```
+
+#### Modrinth App
+1. Edit the instance, go to Java and memory -> Customize
+2. Drag the memory allocation slider to 11444 or type it in. This represents 12GB of RAM allocation.
+3. Add the arguments in the provided box. These tell Java to use advanced garbage collection and reserve extra memory for code caching.
+
+#### Prism Launcher
+1. Edit the instance, go to Settings -> Java
+2. Check the box marked Memory and type 11444 into each of the memory usage boxes. This represents 12GB of RAM allocation.
+3. Check the box marked Java Arguments and paste the above arguments in. These tell Java to use advanced garbage collection and reserve extra memory for code caching.
+
+## Creating your first world
+Choose the difficulty setting you'd like; I recommend turning on Commands for most modpacks in case you encounter something buggy you need to deal with.
+
+The game will run a little slow for a minute or so when you first join your new world while it builds distant terrain. Once it evens out, it'll be really pretty and should run smoothly. If not, make sure you followed the Java settings above, and then if it's still an issue you can file an Issue here on Github.
