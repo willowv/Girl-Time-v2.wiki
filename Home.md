@@ -1,5 +1,5 @@
 # Welcome to Girl Time!
-<img height="600" alt="Willow's minecraft avatar looks at the camera, standing in a building next to various cooking/preparation stations featuring sushi." src="https://github.com/user-attachments/assets/0080069f-c5bc-48f9-b82b-44535bc1fce1" />
+<img height="300" alt="Willow's minecraft avatar looks at the camera, standing in a building next to various cooking/preparation stations featuring sushi." src="https://github.com/user-attachments/assets/0080069f-c5bc-48f9-b82b-44535bc1fce1" />
 
 Thanks so much for checking out my modpack. This modpack is a distillation of everything I think is fun about modded Minecraft. It gives a drive that I feel is missing in vanilla minecraft, and adds a lot of fun and color to the world.
 
